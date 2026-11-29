@@ -17,7 +17,7 @@
 ### 🚀 Agora
 
 - 💼 Full stack na **Wescore** desde 2024
-- ⚔️ Desenvolvendo o [**Juramento**](https://github.com/jonidefjan/Juramento), jogo de duelos 1x1 por gestos em Unreal Engine 5 para Android e iOS
+- ⚔️ Desenvolvendo o **Juramento**, jogo de duelos 1x1 por gestos em Unreal Engine 5 para Android e iOS
 - 🎮 Evoluindo o **Reliquary**, um auto-battler no navegador com visual 3D pixel art ([jogar](https://jm77os.com.br/game/))
 - 🎓 Cursando **Game Design** na UNIFACS
 - 🤖 Usando IA no fluxo de trabalho (Claude Code) para pair programming, revisão e refatoração
@@ -40,7 +40,7 @@
 
 ---
 
-### ⚔️ Em desenvolvimento: [Juramento](https://github.com/jonidefjan/Juramento)
+### ⚔️ Em desenvolvimento: Juramento
 
 > *Um samurai atravessa 81 provações rumo ao oeste, vencendo onis e lendas da Ásia pela leitura e pelo tempo certo, para cumprir um juramento.*
 
@@ -57,7 +57,7 @@ Jogo mobile de **duelos 1x1 por gestos**, em tela vertical, inspirado em Infinit
 ![iOS](https://img.shields.io/badge/iOS-000000?style=flat&logo=apple&logoColor=white)
 ![Status](https://img.shields.io/badge/status-vertical_slice-orange?style=flat)
 
-📂 **[Ver o repositório](https://github.com/jonidefjan/Juramento)**: código C++, GDD e testes, desenvolvido em público.
+<sub>🔒 Repositório privado durante o desenvolvimento.</sub>
 
 ---
 
