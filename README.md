@@ -17,7 +17,8 @@
 ### 🚀 Agora
 
 - 💼 Full stack na **Wescore** desde 2024
-- 🎮 Desenvolvendo o **Reliquary**, um auto-battler no navegador com visual 3D pixel art ([jogar](https://jm77os.com.br/game/))
+- ⚔️ Desenvolvendo o **Juramento**, jogo de duelos 1x1 por gestos em Unreal Engine 5 para Android e iOS
+- 🎮 Evoluindo o **Reliquary**, um auto-battler no navegador com visual 3D pixel art ([jogar](https://jm77os.com.br/game/))
 - 🎓 Cursando **Game Design** na UNIFACS
 - 🤖 Usando IA no fluxo de trabalho (Claude Code) para pair programming, revisão e refatoração
 
@@ -36,6 +37,27 @@
 | **Segurança** | JWT com rotação de refresh token, OAuth2/SSO, MFA, RBAC, CSP/HSTS, rate limiting |
 | **Entrega** | Git, GitHub Actions, Docker, Azure, Vercel, Sentry, Jest, TDD |
 | **Games** | Three.js, Unity (C#), Unreal Engine, Blender |
+
+---
+
+### ⚔️ Em desenvolvimento: Juramento
+
+> *Um samurai atravessa 81 provações rumo ao oeste, vencendo onis e lendas da Ásia pela leitura e pelo tempo certo, para cumprir um juramento.*
+
+Jogo mobile de **duelos 1x1 por gestos**, em tela vertical, inspirado em Infinity Blade, Shadow Fight 2 e Sekiro.
+
+- **Combate por leitura:** esperar o golpe, aparar no instante certo e punir a abertura.
+- **Juramentos:** antes de cada duelo você escolhe uma restrição que muda as regras da luta. Se cumprir, ela forja seu equipamento.
+- **Lendas jogáveis:** cada chefe vencido vira um estilo de luta, com arma, tempos e finalizador próprios.
+- **Bastidores:** Unreal Engine 5.8 em C++, Android e iOS, GDD completo, testes automatizados e CI.
+
+![Unreal Engine](https://img.shields.io/badge/Unreal_Engine_5-0E1128?style=flat&logo=unrealengine&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-000000?style=flat&logo=apple&logoColor=white)
+![Status](https://img.shields.io/badge/status-vertical_slice-orange?style=flat)
+
+<sub>🔒 Repositório privado durante o desenvolvimento.</sub>
 
 ---
 
