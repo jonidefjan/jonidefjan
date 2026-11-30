@@ -18,6 +18,7 @@
 
 - 💼 Full stack na **Wescore** desde 2024
 - ⚔️ Desenvolvendo o **Juramento**, jogo de duelos 1x1 por gestos em Unreal Engine 5 para Android e iOS
+- 📦 Publiquei o **boleto-reader**, lib open source que lê boletos e Pix no navegador ([demo](https://jonidefjan.github.io/boleto-reader/))
 - 🎮 Evoluindo o **Reliquary**, um auto-battler no navegador com visual 3D pixel art ([jogar](https://jm77os.com.br/game/))
 - 🎓 Cursando **Game Design** na UNIFACS
 - 🤖 Usando IA no fluxo de trabalho (Claude Code) para pair programming, revisão e refatoração
@@ -65,6 +66,7 @@ Jogo mobile de **duelos 1x1 por gestos**, em tela vertical, inspirado em Infinit
 
 | Projeto | O que é | Stack | Status |
 |---|---|---|---|
+| [**boleto-reader**](https://github.com/jonidefjan/boleto-reader) | Biblioteca open source que lê boletos e o Pix do boleto híbrido no navegador, sem servidor: câmera, foto, PDF e texto. Cascata de decodificadores com WebAssembly, decodificador ITF próprio, 144 testes e benchmark. [▶ Demo](https://jonidefjan.github.io/boleto-reader/) | TypeScript, WebAssembly, React, PWA | 🟢 No ar |
 | [**Reliquary + portfólio**](https://github.com/jonidefjan/legendary-fiesta) | Auto-battler no navegador com visual 3D pixel art: 45 itens, chefes, meta-progressão e 474 testes automatizados. [▶ Jogar](https://jm77os.com.br/game/) | JavaScript puro, Three.js | 🟢 No ar |
 | [**Predictus**](https://github.com/jonidefjan/predictus) | Cadastro multi-etapas com salvamento a cada passo, MFA por e-mail e recuperação de cadastros abandonados via cron. Clean Architecture no back-end. | NestJS, Next.js, PostgreSQL, Docker | ✅ Concluído |
 | [**Análise de sentimentos**](https://github.com/jonidefjan/backend-challenge-092025) | API determinística de sentimento e engajamento, otimizada para responder em menos de 200 ms com 1000 mensagens, com CI. | Python, FastAPI, pytest | ✅ Concluído |
